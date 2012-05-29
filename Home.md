@@ -1,0 +1,1 @@
+Welcome to the b3log-solo wiki!
