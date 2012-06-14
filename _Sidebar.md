@@ -1,4 +1,4 @@
-# [[w:Oracle Database|Oracle]]   手册]用户
+# [[w:用户手册|wiki]]
 ## 安装
 ### GAE版前提准备
 ### GAE本地测试
