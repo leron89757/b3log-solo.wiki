@@ -1,4 +1,4 @@
-# [[w:http://www.b3log.org]手册]用户
+# [[w:Oracle Database|Oracle]]   手册]用户
 ## 安装
 ### GAE版前提准备
 ### GAE本地测试
