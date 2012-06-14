@@ -1,4 +1,4 @@
-# [http://www.baidu.com 手册] 用户
+# [http://www.b3log.org手册]用户
 ## 安装
 ### GAE版前提准备
 ### GAE本地测试
