@@ -1,65 +1,31 @@
-h1. b3log wiki
+"B3log Solo":https://github.com/b3log/b3log-solo  是款开源（ "Apache License 2.0":http://www.apache.org/licenses/LICENSE-2.0.html ）的博客程序，不仅可以运行在 "Google App Engine":http://code.google.com/appengine  上，也可以运行在标准 Servlet 容器上。
 
-h2. <a name="test">关于 B3log Solo</a>
+ 当前最新版本： "0.4.5":https://github.com/b3log/b3log-solo/zipball/master 。 
 
-* 点击 "这里":wiki/About 可以了解 B3log Solo
-* "B3log":http://b3log.org
 
-h2. 用户手册
+|特性|示例|实例|文档|QQ 群|
+| * 基于标签的文章分类
+* Ping Google Blog Search Engine
+* 博客/标签 "Atom/RSS":feed  输出
+* "Sitemap":sitemap 输出
+* "评论回复及邮件提醒":comment_reply
+* 自定义页面
+* 置顶/相关/随机/"站外相关文章":external_articles 
+* 文章、页面永久链接（Permalink）
+* 文章草稿夹、 "签名档":article_sign 、 "更新提示":has_update
+* 缓存管理
+* "多用户":multi_users
+* 多语言
+* "换肤":skin
+* 插件
+* "MetaWeblog API":metaweblog
+* 数据备份/恢复
+* <b><font color="#D84600">高性能，低配额</font></b>| * "示例博客":http://demo.b3log.org/
+* 用户名[b3log.solo@gmail.com]
+* 密码[b3logsolo]|* "简约设计の艺术":http://88250.b3log.org/
+* "Vanessa":http://vanessa.b3log.org/ |* "用户手册":UserGuide
+* "开发者手册":pre_dev
+* "常见问题":usr_faq |* 13139268
+ 验证信息：b3log|
 
-* 安装
-** "GAE版前提准备":wiki/Pre_installation
-** "GAE本地测试":wiki/local_test
-** "部署到GAE":wiki/deploy_gae
-** "部署到Tomcat":wiki/deploy_local_tomcat
-* 配置
-** "基本配置":wiki/basic_configuration 
-** "升级":wiki/upgrade
-* 特性
-** "Atom/RSS":wiki/feed
-** "SiteMap":wiki/sitemap
-** "有更新":wiki/has_update
-** "多用户":wiki/multi_users 
-** "文章签名档":wiki/article_sign
-** "皮肤":wiki/skin 
-** "站外相关阅读":wiki/external_articles
-** "访问统计":wiki/statistic
-** "页面缓存":wiki/page_cache
-** "评论/回复":wiki/comment_reply
-** "MetaWeblog API":wiki/metaweblog
-* "修复":wiki/repair
-<hr/>
-
-h2. 开发手册
-
-* "前提准备":wiki/pre_dev
-* 开发环境
-** "Maven2+":wiki/mvn
-** "IDE":wiki/ide
-** "开发框架":wiki/latke
-* 皮肤开发
-** "开发步骤":wiki/develop_steps 
-** "模板变量":wiki/template_variables
-** "版本更新":wiki/skins_change_log 
-* "插件开发":https://docs.google.com/document/pub?id=15H7Q3EBo-44v61Xp_epiYY7vK_gPJLkQaT7T1gkE64w
-* "数据生成":wiki/dev_data_gen
-<hr/>
-
-h2. B3log团队
-
-* "加入团队":wiki/join_us
-* "关于我们":wiki/about_us
-* "任务情况":wiki/b3_tasks 
-<hr/>
-
-h2.  FAQ 
-
-* "使用常见问题":wiki/usr_faq
-* "开发常见问题":wiki/dev_faq 
-<hr/>
-
-h2. 非官方
-
-* "非官方文档":wiki/thirdparty_deploy_gae
-* "非官方皮肤":wiki/thirdparty_skins
-<hr/>
+捐赠项目 "http://me.alipay.com/b3log":http://me.alipay.com/b3log
