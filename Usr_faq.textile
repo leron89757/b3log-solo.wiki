@@ -20,8 +20,8 @@ No name matching appengine.google.com found
 
 
 可能是您修改了 hosts 文件，导致 HTTPS 认证失败，请尝试：
- # 使用非安全方式上传，增加参数如： @appcfg --insecure update xxxxx@ 
- # 删除 appengine.google.com 的 hosts 配置，尝试以其他方式（例如 "代理方式":https://code.google.com/appengine/docs/java/tools/uploadinganapp.html#Using_an_HTTP_Proxy ）进行上传
+ # 使用非安全方式上传，增加参数如： @appcfg --insecure update xxxxx@
+ # 删除 appengine.google.com 的 hosts 配置，尝试以其他方式( "代理方式":http://url.cn/3nWycM )进行上传
 
 <hr/>
 
