@@ -32,7 +32,8 @@
 ||
 * [http://demo.b3log.org/ 示例博客]
 * 用户名
-* b3log.solo@gmail.com
+* b3log.solo
+*@gmail.com
 * 密码[b3logsolo]
 ||
 * [http://88250.b3log.org/ 简约设计の艺术]
