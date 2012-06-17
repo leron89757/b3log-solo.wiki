@@ -30,9 +30,9 @@
 * 数据备份/恢复
 * <b><font color="#D84600">高性能，低配额</font></b>
 ||
-[http://demo.b3log.org/ 示例博客]
-用户名[b3log.solo@gmail.com]
-密码[b3logsolo]
+* [http://demo.b3log.org/ 示例博客]
+* 用户名[b3log.solo@gmail.com]
+* 密码[b3logsolo]
 ||
 * [http://88250.b3log.org/ 简约设计の艺术]
 * [http://vanessa.b3log.org/ Vanessa]
