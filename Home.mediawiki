@@ -32,8 +32,8 @@
 ||
 * [http://demo.b3log.org/ 示例博客]
 ||
-* [http://88250.b3log.org/ 简约设计の艺术]
-* [http://vanessa.b3log.org/ Vanessa]
+[http://88250.b3log.org/ 简约设计の艺术]
+[http://vanessa.b3log.org/ Vanessa]
 ||
 * [[UserGuide|用户手册]]
 * [[pre_dev|开发手册]]
