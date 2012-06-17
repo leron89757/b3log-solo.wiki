@@ -14,8 +14,8 @@
 ||
 *基于标签的文章分类
 * Ping Google Blog Search Engine
-* 博客/标签 [[feed|Atom/RSS]]  输出
-* [[Sitemap|sitemap]] 输出
+* 博客/标签 [[feed|Atom/RSS]]
+* [[Sitemap|sitemap]]
 * [[comment_reply|评论回复及邮件提醒]]
 * 自定义页面
 * 置顶/相关/随机/[[external_articles|站外相关文章]]
