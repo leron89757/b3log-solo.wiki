@@ -2,7 +2,7 @@
 
 当前最新版本： [https://github.com/b3log/b3log-solo/zipball/master 0.4.5] 。 
 
-[http://me.alipay.com/b3log <font color="red">捐赠项目</font>]
+[http://me.alipay.com/b3log 捐赠项目]
 
 {|
 !特性
@@ -14,32 +14,33 @@
 ||
 *基于标签的文章分类
 * Ping Google Blog Search Engine
-* 博客/标签 "Atom/RSS":feed  输出
-* "Sitemap":sitemap 输出
-* "评论回复及邮件提醒":comment_reply
+* 博客/标签 [[feed|Atom/RSS]]  输出
+* [[Sitemap|sitemap]] 输出
+* [[comment_reply|评论回复及邮件提醒]]
 * 自定义页面
-* 置顶/相关/随机/"站外相关文章":external_articles 
+* 置顶/相关/随机/[[external_articles|站外相关文章]]
 * 文章、页面永久链接（Permalink）
-* 文章草稿夹、 "签名档":article_sign 、 "更新提示":has_update
+* 文章草稿夹、 [[article_sign|签名档]] 、 [[has_update|更新提示]]
 * 缓存管理
-* "多用户":multi_users
+* [[multi_users|多用户]]
 * 多语言
-* "换肤":skin
+* [[skin|换肤]]
 * 插件
-* "MetaWeblog API":metaweblog
+* [[metaweblog|MetaWeblog API]]
 * 数据备份/恢复
 * <b><font color="#D84600">高性能，低配额</font></b>
 ||
-"示例博客":http://demo.b3log.org/
+[http://demo.b3log.org/ 示例博客]
 用户名[b3log.solo@gmail.com]
 密码[b3logsolo]
-||* "简约设计の艺术":http://88250.b3log.org/
-* "Vanessa":http://vanessa.b3log.org/
 ||
-* "用户手册":UserGuide
-* "开发者手册":pre_dev
-* "常见问题":usr_faq
+* [http://88250.b3log.org/ 简约设计の艺术]
+* [http://vanessa.b3log.org/ Vanessa]
+||
+* [[UserGuide|用户手册]]
+* [[pre_dev|开发者手册]]
+* [[usr_faq|常见问题]]
 ||
 * 13139268
- 验证信息：b3log
+* 验证信息：b3log
 |}
