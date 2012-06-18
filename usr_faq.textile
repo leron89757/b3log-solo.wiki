@@ -30,6 +30,6 @@ h3. 为什浏览统计数么一直不变？
 另外，由于 "页面缓存":page_cache （默认开启）的原因，统计数在页面上是不会有改变的，除非页面缓存被清空了
 
 h3. 忘记登录口令怎么办？
- * GAE 版本请到"GAE 管理控制台":http://appengine.google.com Datasotre Viewer 一栏查看 User 存储
+ * GAE 版本请到 "GAE 管理控制台":http://appengine.google.com Datasotre Viewer 一栏查看 User 存储
  * 本地容器版本请直接查看数据表 User
 <br/>
