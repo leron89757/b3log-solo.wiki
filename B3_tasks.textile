@@ -33,4 +33,4 @@ h2. 任务情况
 |28|Solo 0.4.1 发布|D|2012-04-26|2012-04-26|2012-04-26|已完成||
 |29|Solo 0.4.5 发布|D|2012-06-01|2012-06-01|2012-06-01|已完成||
 |30|Latke <font color="gray">Local</font>/<font color="brown">GAE</font> Repository 查询投影支持|D, Y|2012-05-08|2012-05-15|2012-05-15|已完成||
-|31|Solo 项目文档迁移(GoogleCode "?":http://code.google.com/p/b3log-solo/w/edit/GoogleCode  -> GitHub "?":http://code.google.com/p/b3log-solo/w/edit/GitHub )|J|2012-06-05|2012-06-12|70%|||
+|31|Solo 项目文档迁移(GoogleCode -> GitHub)|J|2012-06-05|2012-06-12|2012-06-12|已完成||
