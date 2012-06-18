@@ -33,6 +33,3 @@ h3. 忘记登录口令怎么办？
  * GAE 版本请到 "管理控制台":http://appengine.google.com GAE  Datasotre 一栏查看 User 存储
  * 本地容器版本请直接查看数据表 User
 <br/>
-
-
-_Sidebar.ext 
