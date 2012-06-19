@@ -24,6 +24,7 @@ h2. 升级
 
 __注意__ ： 
 
-*  <font color='red'>  *不能进行跨版本升级*  </font>
+* <font color='red'>不能</font>跨版本升级
+* 请注意修改 <font color='red'>latke.properties</font> 配置
 * 调整索引引起的 404
  如果访问页面出现 404，并且在 "GAE 管理控制台":http://appengine.google.com/ 数据索引里看到有索引状态为 “Building”的话，请耐心等待再重访问试试。
