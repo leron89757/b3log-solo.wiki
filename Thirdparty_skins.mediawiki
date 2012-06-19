@@ -2,14 +2,14 @@
 ** iDream
 
 <img src="http://img13.poco.cn/mypoco/myphoto/20120619/19/5658404720120619190701069.jpg"/>
- # 下载地址： "http://code.google.com/p/noday/downloads/list":http://code.google.com/p/noday/downloads/list
+ # 下载地址： [[http://code.google.com/p/noday/downloads/list]]
  # 作者：<a href="http://www.noday.net" target="_blank">燃烧</a>
 
 ** 5stylesm
 
 <img src="http://img170.poco.cn/mypoco/myphoto/20120619/19/5658404720120619191228040.jpg"/>
  # 下载地址： "http://code.google.com/p/noday/downloads/list":http://code.google.com/p/noday/downloads/list
- # 作者：<a href="http://www.noday.net" target="_blank">燃烧</a>
+ # 作者： <a href="http://www.noday.net" >燃烧</a>
 
 ** Shawn
 
