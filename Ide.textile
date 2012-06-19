@@ -12,7 +12,7 @@ h5. 配置
 # 在根项目上进行构建（mvn install）
 # 在 IDE 中打开项目，并展开（打开）所有模块项目。找到 B3log Solo (GAE) 项目，右键 ->定制 -> gae:unpack（ __在每次 GAE SDK 升级后都需要运行此命令__ ）
 
-!http://b3log-solo.googlecode.com/svn/wiki/src/images/gae-unpack.jpg!
+<img src="http://img13.poco.cn/mypoco/myphoto/20120619/19/5658404720120619191545036.jpg"/>
 
 5. 运行项目。右键项目，定制 -> gae:run
 6. 部署项目，定制 -> gae:deploy，按提示在控制台输入账号密码即可
