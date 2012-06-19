@@ -36,7 +36,7 @@
 [http://vanessa.b3log.org/ Vanessa]
 ||
 
-*[[UserGuide|用户手册]]
+*[[Pre_installation|用户手册]]
 *[[pre_dev|开发手册]]
 *[[usr_faq|常见问题]]
 
