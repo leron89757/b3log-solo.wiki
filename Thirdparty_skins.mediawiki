@@ -1,32 +1,33 @@
 * 非官方皮肤
+
 ** iDream
 
 <img src="http://img13.poco.cn/mypoco/myphoto/20120619/19/5658404720120619190701069.jpg"/>
- # 下载地址： [[http://code.google.com/p/noday/downloads/list]]
- # 作者：<a href="http://www.noday.net" target="_blank">燃烧</a>
+  下载地址： [[http://code.google.com/p/noday/downloads/list]]
+  作    者： [[http://www.noday.net|燃烧]]
 
 ** 5stylesm
 
 <img src="http://img170.poco.cn/mypoco/myphoto/20120619/19/5658404720120619191228040.jpg"/>
- # 下载地址： "http://code.google.com/p/noday/downloads/list":http://code.google.com/p/noday/downloads/list
- # 作者： <a href="http://www.noday.net" >燃烧</a>
+ # 下载地址： [[http://code.google.com/p/noday/downloads/list]]
+ # 作    者： [[http://www.noday.net|燃烧]]
 
 ** Shawn
 
 <img src="http://imgmi.net/7/79e30056.png"/>
 
- # 下载地址： "http://code.google.com/p/blogskins/downloads/list":http://code.google.com/p/blogskins/downloads/list
- # 作者：<a href="http://www.ansen.org" target="_blank">Ansen</a>
+ # 下载地址： [[http://code.google.com/p/blogskins/downloads/list]]
+ # 作    者： [[http://www.ansen.org|Ansen]]
 
 ** Coda
 
  <img src="http://imgmi.net/7/79e30056.png" />
- # 下载地址： "http://code.google.com/p/blogskins/downloads/list":http://code.google.com/p/blogskins/downloads/list
- # 作者：<a href="http://www.ansen.org" target="_blank">Ansen</a>
+ # 下载地址： [[http://code.google.com/p/blogskins/downloads/list]]
+ # 作    者： [[http://www.ansen.org|Ansen]]
 
 <hr/>
 
 ** 更多
 
- "http://code.google.com/p/blogskins/downloads/list":http://code.google.com/p/blogskins/downloads/list  <br/>
- "http://code.google.com/p/noday/downloads/list":http://code.google.com/p/noday/downloads/list
+ [[http://code.google.com/p/blogskins/downloads/list]]
+ [[http://code.google.com/p/noday/downloads/list]]
