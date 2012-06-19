@@ -4,9 +4,7 @@ h2. IDE
 
 下面是对 GAE 版的运行方式进行介绍。标准 Servlet 容器版本的运行方式与通常项目一样，这里不再描述。
 
-h5. NetBeans (__推荐的__ )
-
-* NetBeans:  "http://netbeans.org/downloads/index.html":http://netbeans.org/downloads/index.html
+h5. "NetBeans":http://netbeans.org/downloads/index.html (__推荐的__ )
 
 h5. 配置
 # 工具 -> 选项 -> 其他 -> Maven -> 外部&Maven主页 -> 浏览，把 Maven 的路径加上
@@ -19,9 +17,7 @@ h5. 配置
 5. 运行项目。右键项目，定制 -> gae:run
 6. 部署项目，定制 -> gae:deploy，按提示在控制台输入账号密码即可
 
-h5. Eclipse
-
-Eclipse: "http://www.eclipse.org":http://www.eclipse.org
+h5. "eclipse":http://www.eclipse.org
 
 h5. 配置
 # 安装 Maven 的插件。插件地址如下(感谢 tomaer 的提供)：
