@@ -2,8 +2,11 @@
 
 当前最新版本： [https://github.com/b3log/b3log-solo/zipball/master 0.4.5] 。 
 
-[http://me.alipay.com/b3log 捐赠项目]
+<a href="http://me.alipay.com/b3log" ><img src="http://img170.poco.cn/mypoco/myphoto/20120619/19/5658404720120619190100092.jpg"/></a>
 
+<!--
+[[http://img170.poco.cn/mypoco/myphoto/20120619/19/5658404720120619190100092.jpg | http://me.alipay.com/b3log]]
+-->
 {|
 !特性
 !示例
