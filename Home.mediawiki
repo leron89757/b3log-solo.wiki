@@ -10,7 +10,6 @@
 {|
 !特性
 !示例
-!实例
 !文档
 !QQ群
 |-
@@ -34,9 +33,6 @@
 *<b><font color="#D84600">高性能，低配额</font></b>
 ||
 [http://demo.b3log.org/ 示例博客]
-||
-[http://88250.b3log.org/ 简约设计の艺术]
-[http://vanessa.b3log.org/ Vanessa]
 ||
 
 *[[Pre_installation|用户手册]]
