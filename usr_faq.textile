@@ -2,7 +2,7 @@ h2. 用户使用常见问题
 
 h3. 为何修改偏好设定一直出现“载入中”？
 
-请先检查您是否使用了代理程序（例如 GoAgent）访问？如果不是代理的问题，请报 "Issue":http://code.google.com/p/b3log-solo/issues/entry
+请先检查您是否使用了代理程序（例如 GoAgent）访问？如果不是代理的问题，请报 "Issue":https://github.com/b3log/b3log-solo/issues/new
 
 h3. 如何重新初始化？
 
