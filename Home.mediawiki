@@ -1,6 +1,6 @@
 [https://github.com/b3log/b3log-solo B3log Solo]  是款开源（[http://www.apache.org/licenses/LICENSE-2.0.html Apache License 2.0] ）的博客程序，不仅可以运行在 [http://code.google.com/appengine Google App Engine]  上，也可以运行在标准 Servlet 容器上。
 
-当前最新版本： [https://github.com/b3log/b3log-solo/zipball/master 0.4.5] 。 
+当前最新版本： [https://github.com/b3log/b3log-solo/zipball/master 0.4.6] 。 
 
 <a href="http://me.alipay.com/b3log" ><img src="http://img170.poco.cn/mypoco/myphoto/20120619/19/5658404720120619190100092.jpg"/></a>
 
